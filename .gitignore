@@ -1,0 +1,13 @@
+target/
+*.jar
+*.war
+node_modules/
+dist/
+.idea/
+*.iml
+*.log
+/tmp/
+/logs/
+.vscode/
+.DS_Store
+dump.rdb
